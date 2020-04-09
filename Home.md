@@ -69,4 +69,9 @@ Has live retheming and text rewrapping! Unfortunately no Xresources support, but
 
 ## Kitty
 
-# File 
+# File Manager
+## ranger
+I find that it handles previews and file opening better than `lf`. It seems to support more file types and opens in the same window (my preference).
+
+## lf
+I can probably get lf to do everything I get out of ranger, but I haven't looked into it yet.
