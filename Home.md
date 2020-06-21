@@ -1,8 +1,7 @@
 Programs I use for everything:
 
 This wiki will be a place for notes about the programs/software I do and
-don't use. I will be updating this over time. All of the empty headings
-are sections that I do eventually want to fill in.
+don't use. I will be updating this over time.
 
 Each section will begin with what I currently use in that category and
 continue with notes about other programs in approximate descending order
@@ -49,6 +48,7 @@ things.
 - AUR
 - Custom *pacman* repo
 - Mix and match repos (franken-distro)
+
 So I probably wouldn't go for Arch or other Arch-based distros.
 
 ## Gentoo
